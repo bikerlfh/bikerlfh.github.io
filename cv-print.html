@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume - Senior Software Developer">
+  <title>Resume | Luis Henriquez</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/cv-print.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>">
+</head>
+<body>
+  <!-- Action Button (hidden in print) -->
+  <div class="cv-actions no-print">
+    <button type="button" class="cv-actions__btn cv-actions__btn--print" id="print-btn">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 6 2 18 2 18 9"></polyline>
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+        <rect x="6" y="14" width="12" height="8"></rect>
+      </svg>
+      Print
+    </button>
+  </div>
+
+  <!-- CV Content -->
+  <div class="cv" id="cv-content">
+    <!-- Header -->
+    <header class="cv__header">
+      <div class="cv__header-content">
+        <h1 class="cv__name" id="cv-name">Loading...</h1>
+        <p class="cv__title" id="cv-title"></p>
+        <p class="cv__location" id="cv-location"></p>
+        <div class="cv__contact" id="cv-contact">
+          <!-- Contact info loaded dynamically -->
+        </div>
+      </div>
+      <div class="cv__avatar" id="cv-avatar"></div>
+    </header>
+
+    <!-- Summary -->
+    <section class="cv__section">
+      <h2 class="cv__section-title">Professional Summary</h2>
+      <p class="cv__summary" id="cv-summary"></p>
+    </section>
+
+    <!-- Experience -->
+    <section class="cv__section">
+      <h2 class="cv__section-title">Professional Experience</h2>
+      <div id="cv-experience">
+        <!-- Experience loaded dynamically -->
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="cv__section">
+      <h2 class="cv__section-title">Technical Skills</h2>
+      <div class="cv__skills" id="cv-skills">
+        <!-- Skills loaded dynamically -->
+      </div>
+    </section>
+
+    <!-- Soft Skills -->
+    <section class="cv__section">
+      <h2 class="cv__section-title">Soft Skills</h2>
+      <div class="cv__soft-skills" id="cv-soft-skills">
+        <!-- Soft skills loaded dynamically -->
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="cv__section">
+      <h2 class="cv__section-title">Key Projects</h2>
+      <div id="cv-projects">
+        <!-- Projects loaded dynamically -->
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="cv__section">
+      <h2 class="cv__section-title">Education</h2>
+      <div id="cv-education">
+        <!-- Education loaded dynamically -->
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="cv__section">
+      <h2 class="cv__section-title">Certifications</h2>
+      <div class="cv__certifications" id="cv-certifications">
+        <!-- Certifications loaded dynamically -->
+      </div>
+    </section>
+
+    <!-- Languages -->
+    <section class="cv__section">
+      <h2 class="cv__section-title">Languages</h2>
+      <div class="cv__languages" id="cv-languages">
+        <!-- Languages loaded dynamically -->
+      </div>
+    </section>
+  </div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/cv-print.js"></script>
+</body>
+</html>

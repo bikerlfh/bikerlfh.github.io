@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Typography
+   ========================================================================== */
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Text Utilities */
+.text-xs { font-size: 0.625rem; }
+.text-sm { font-size: 0.75rem; }
+.text-base { font-size: 0.875rem; }
+.text-lg { font-size: 1.125rem; }
+.text-xl { font-size: 1.25rem; }
+.text-2xl { font-size: 1.5rem; }
+.text-3xl { font-size: 1.875rem; }
+
+/* Colors */
+.text-phosphor { color: var(--color-phosphor); }
+.text-phosphor-dim { color: var(--color-phosphor-dim); }
+.text-primary { color: var(--color-primary); }
+
+/* Opacity variants */
+.text-phosphor-90 { color: rgba(51, 255, 51, 0.9); }
+.text-phosphor-80 { color: rgba(51, 255, 51, 0.8); }
+.text-phosphor-70 { color: rgba(51, 255, 51, 0.7); }
+.text-phosphor-60 { color: rgba(51, 255, 51, 0.6); }
+.text-phosphor-40 { color: rgba(51, 255, 51, 0.4); }
+
+/* Glow Effect */
+.glow-text {
+  text-shadow: var(--shadow-glow);
+}
+
+/* Tracking */
+.tracking-tight { letter-spacing: -0.015em; }
+.tracking-wide { letter-spacing: 0.05em; }
+.tracking-wider { letter-spacing: 0.1em; }
+.tracking-widest { letter-spacing: 0.15em; }
+
+/* Text Transform */
+.uppercase { text-transform: uppercase; }
+.lowercase { text-transform: lowercase; }
+.capitalize { text-transform: capitalize; }
+
+/* Truncate */
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
