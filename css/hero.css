@@ -5,8 +5,9 @@
   background: linear-gradient(#ff9e80, #ffc9a3 45%, #ffe3bd 70%);
   color: var(--night);
 }
-.hero__band { position: relative; padding-top: 14px; padding-bottom: clamp(290px, 31vw, 450px); }
-.hero__city { position: absolute; left: 0; bottom: 0; width: 100%; height: clamp(300px, 40vw, 560px); }
+.hero__band { position: relative; padding-top: 14px; padding-bottom: max(290px, 29vw); }
+/* 40vw is the drawing's own proportion (1400x560). A lower limit on wide screens would crop the sky and the church */
+.hero__city { position: absolute; left: 0; bottom: 0; width: 100%; height: max(300px, 40vw); }
 
 .menu { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; margin-bottom: clamp(20px, 3vw, 40px); }
 .menu a { padding: 10px 0; font-weight: 600; text-decoration: none; }
