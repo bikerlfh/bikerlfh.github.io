@@ -1,0 +1,26 @@
+/* Projects: one in depth, the rest as cards */
+.case { margin-top: 30px; padding: clamp(22px, 4vw, 52px); border-radius: 22px; background: #fff1e2; color: var(--night); }
+.case h3 { font-size: clamp(34px, 4.4vw, 56px); }
+.case__intro { max-width: 38em; margin-top: 10px; font-size: 19px; }
+.case__why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 34px; margin-top: 34px; }
+.case__why h4 { margin-bottom: 6px; font-size: 22px; }
+.case__why p { max-width: 30em; }
+
+.diagram { display: grid; grid-template-columns: 1fr 46px 1.5fr 46px 1fr; align-items: center; margin-top: 34px; }
+.diagram ul { display: grid; gap: 10px; }
+.diagram li { padding: 13px 16px; border-radius: 10px; background: #ffd3b8; font-weight: 600; }
+.diagram > ul:last-child li { background: #f3bd6b; }
+.diagram div { padding: 22px; border-radius: 16px; background: #2f6f6d; color: #fff; }
+.diagram div li { background: #245957; }
+.diagram b { display: block; margin-bottom: 14px; font: 700 25px/1.1 var(--title); }
+.diagram i { height: 14px; background: repeating-linear-gradient(90deg, #c4513f 0 14px, #e8894f 14px 28px); }
+
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 18px; }
+.card { display: flex; flex-direction: column; gap: 10px; padding: 28px; border-radius: 18px; background: var(--c); color: var(--t); }
+.card h3 { font-size: 28px; }
+.card__tech { margin-top: auto; padding-top: 10px; font-weight: 600; }
+
+@media (max-width: 860px) {
+  .case__why, .cards, .diagram { grid-template-columns: minmax(0, 1fr); }
+  .diagram i { width: 14px; height: 34px; margin: auto; background: repeating-linear-gradient(#c4513f 0 14px, #e8894f 14px 28px); }
+}

@@ -1,346 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Senior Software Developer Portfolio - Retro Terminal Style">
-  <meta name="theme-color" content="#0a0f14">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luis Henriquez, senior backend engineer</title>
+  <meta name="description" content="Senior backend engineer in Bogotá. Python and Django systems underneath credit products in six countries.">
+  <meta name="theme-color" content="#ff9e80">
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Developer Portfolio | Terminal Edition">
-  <meta property="og:description" content="Senior Software Developer with 11+ years of experience">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://luisferhenriquez.com/">
+  <meta property="og:title" content="Luis Henriquez, senior backend engineer">
+  <meta property="og:description" content="I build the part you don’t see: Python and Django systems underneath credit products in six countries.">
+  <meta property="og:image" content="https://luisferhenriquez.com/assets/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Illustration of Bogotá at sunrise, with Monserrate above the city">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <title>Developer Portfolio | Terminal v1.0.5</title>
-
-  <!-- Fonts -->
+  <link rel="canonical" href="https://luisferhenriquez.com/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="css/main.css">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@700&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/experience.css">
+  <link rel="stylesheet" href="css/work.css">
+  <link rel="stylesheet" href="css/closing.css">
+  <script type="module" src="js/app.js"></script>
 </head>
-<body class="app">
-  <!-- Matrix Rain Background -->
-  <canvas id="matrix-bg" aria-hidden="true"></canvas>
+<body>
+  <a class="skip" href="#content" data-text="ui.skip">Skip to content</a>
 
-  <!-- Header -->
-  <header class="header content-layer">
-    <div class="header__left">
-      <button class="header__menu-btn" type="button" aria-label="Open menu" id="menu-toggle">
-        <span class="material-symbols-outlined">menu</span>
-      </button>
-
-      <div class="header__logo glow-text">
-        <div class="header__logo-icon">
-          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z" fill="currentColor"/>
-          </svg>
+  <header class="hero" id="top">
+    <svg class="hero__city" id="city" viewBox="0 0 1400 560" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"></svg>
+    <div class="band hero__band">
+      <div class="inner">
+        <nav class="menu">
+          <a class="menu__name" href="#top" data-text="profile.name">Luis Henriquez</a>
+          <a href="#experience" data-text="ui.navExperience">Experience</a>
+          <a href="#work" data-text="ui.navWork">Work</a>
+          <a href="#contact" data-text="ui.navContact">Contact</a>
+          <button class="menu__lang" id="lang" type="button" lang="es" data-to="es">Español</button>
+        </nav>
+        <h1 data-text="profile.headline">I build the part you don’t see</h1>
+        <p class="hero__role" data-text="profile.role">Luis Henriquez, senior backend engineer in Bogotá</p>
+        <p class="hero__lead" data-text="profile.lead">My systems sit underneath credit products in six countries. Scroll down to see what holds them up.</p>
+        <div class="actions">
+          <a class="button button--solid" href="cv-print.html" data-keep-lang data-text="ui.viewCv">View CV</a>
+          <a class="button" href="#contact" data-text="ui.getInTouch">Get in touch</a>
         </div>
-        <h2 class="header__title">SYS_PORTFOLIO_V1.0.5</h2>
-      </div>
-    </div>
-
-    <div class="header__actions">
-      <a href="cv-print.html" target="_blank" class="header__btn header__btn--cv" title="View ATS-friendly CV">
-        <span class="material-symbols-outlined" style="font-size: 1rem; margin-right: 0.25rem;">description</span>
-        PRINT
-      </a>
-
-      <div class="header__social" id="header-social">
-        <!-- Social links loaded dynamically from resume.json -->
-      </div>
-
-      <div class="header__avatar"
-           style="background-image: url('https://api.dicebear.com/7.x/bottts/svg?seed=developer&backgroundColor=0a0f14');"
-           role="img"
-           aria-label="User avatar">
       </div>
     </div>
   </header>
 
-  <!-- Main Content -->
-  <div class="main-wrapper content-layer">
-    <!-- CRT Effects -->
-    <div class="crt-overlay" aria-hidden="true"></div>
-    <div class="scanline" aria-hidden="true"></div>
+  <main id="content">
+    <p class="load-error" id="load-error" role="alert" hidden data-text="ui.loadError">The rest of this page could not load. You can still reach me by email or on LinkedIn.</p>
 
-    <!-- Sidebar Overlay (Mobile) -->
-    <div class="sidebar-overlay" id="sidebar-overlay" aria-hidden="true"></div>
+    <section class="experience" id="experience" data-from-data hidden>
+      <h2 class="visually-hidden" data-text="ui.navExperience">Experience</h2>
+      <nav class="rail" id="rail" data-label="ui.jumpToYear" aria-label="Jump to a year"></nav>
+      <div id="layers"></div>
+    </section>
 
-    <!-- Sidebar -->
-    <aside class="sidebar sidebar--mobile-hidden" id="sidebar">
-      <button class="sidebar__close" type="button" aria-label="Close menu" id="sidebar-close">
-        <span class="material-symbols-outlined">close</span>
-      </button>
-
-      <div class="sidebar__content">
-        <!-- Profile -->
-        <div class="sidebar__profile">
-          <div class="sidebar__avatar"
-               style="background-image: url('https://api.dicebear.com/7.x/bottts/svg?seed=developer&backgroundColor=0a0f14');">
-          </div>
-          <div class="sidebar__info">
-            <h1 class="sidebar__name glow-text">SENIOR_DEV_01</h1>
-            <p class="sidebar__headline"><!-- Loaded from resume.json --></p>
-            <p class="sidebar__position"><!-- Loaded from resume.json --></p>
-            <p class="sidebar__location"><!-- Loaded from resume.json --></p>
-          </div>
-        </div>
-
-        <!-- Navigation -->
-        <nav class="sidebar__nav" aria-label="Section navigation">
-          <p class="sidebar__path">C:\USER\&gt;</p>
-
-          <a href="#about" class="sidebar__link sidebar__link--active">
-            <span class="material-symbols-outlined sidebar__link-icon">description</span>
-            <span class="sidebar__link-text glow-text">ABOUT.txt</span>
-          </a>
-
-          <div class="sidebar__submenu">
-            <a href="#experience" class="sidebar__link">
-              <span class="material-symbols-outlined sidebar__link-icon">terminal</span>
-              <span class="sidebar__link-text">experience.sh</span>
-            </a>
-
-            <a href="#education" class="sidebar__link">
-              <span class="material-symbols-outlined sidebar__link-icon">history_edu</span>
-              <span class="sidebar__link-text">education.log</span>
-            </a>
-
-            <a href="#skills" class="sidebar__link">
-              <span class="material-symbols-outlined sidebar__link-icon">settings_input_component</span>
-              <span class="sidebar__link-text">skills.config</span>
-            </a>
-
-            <a href="#soft-skills" class="sidebar__link">
-              <span class="material-symbols-outlined sidebar__link-icon">reorder</span>
-              <span class="sidebar__link-text">soft_skills.cfg</span>
-            </a>
-
-            <!-- Projects folder - rendered dynamically -->
-            <div class="sidebar__folder-section" id="sidebar-projects-section">
-              <div class="sidebar__folder">
-                <span class="material-symbols-outlined sidebar__link-icon">folder_copy</span>
-                <span>projects/</span>
-              </div>
-              <div class="sidebar__submenu" id="sidebar-projects-list">
-                <!-- Content loaded dynamically from resume.json -->
-              </div>
-            </div>
-
-            <a href="#certifications" class="sidebar__link">
-              <span class="material-symbols-outlined sidebar__link-icon">verified</span>
-              <span class="sidebar__link-text">certifications.lic</span>
-            </a>
-
-            <a href="#languages" class="sidebar__link">
-              <span class="material-symbols-outlined sidebar__link-icon">translate</span>
-              <span class="sidebar__link-text">languages.config</span>
-            </a>
-          </div>
-        </nav>
+    <section class="band" id="work" data-from-data hidden>
+      <div class="inner">
+        <h2 data-text="ui.workTitle">What’s down there</h2>
+        <div id="featured"></div>
+        <div class="cards" id="cards"></div>
       </div>
+    </section>
 
-      <!-- Sidebar Footer -->
-      <div class="sidebar__footer">
-        <div class="sidebar__diagnostics">
-          <p class="sidebar__diagnostics-label">System Diagnostics</p>
-          <div class="sidebar__progress-bar">
-            <div class="sidebar__progress-fill" style="width: 74%;"></div>
-          </div>
-          <div class="sidebar__progress-info">
-            <span>CPU LOAD</span>
-            <span class="sidebar__progress-value">74%</span>
-          </div>
+    <section class="band" id="tools" data-from-data hidden>
+      <div class="inner">
+        <h2 data-text="ui.toolsTitle">What I dig with</h2>
+        <div class="tools" id="tools-list"></div>
+      </div>
+    </section>
+
+    <section class="band background" id="background" data-from-data hidden>
+      <div class="inner">
+        <h2 data-text="ui.backgroundTitle">Where it started</h2>
+        <div class="background__list" id="background-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="band contact" id="contact">
+    <div class="inner contact__inner">
+      <img class="contact__photo" id="photo" hidden alt="" width="200" height="200">
+      <div>
+        <p data-text="ui.contactLead">Want to dig deeper?</p>
+        <a class="contact__mail" href="mailto:luisferhenriquez@gmail.com">luisferhenriquez@gmail.com</a>
+        <div class="actions">
+          <a class="button" href="https://www.linkedin.com/in/luisferhenriquez/">LinkedIn</a>
+          <a class="button" href="https://github.com/bikerlfh">GitHub</a>
+          <a class="button" href="cv-print.html" data-keep-lang data-text="ui.cv">CV</a>
         </div>
       </div>
-    </aside>
-
-    <!-- Terminal Content -->
-    <main class="terminal">
-      <div class="terminal__content">
-
-        <!-- About Section -->
-        <section id="about" class="terminal__section">
-          <pre class="terminal__ascii" aria-hidden="true"> █████╗ ██████╗  ██████╗ ██╗   ██╗████████╗     ███╗   ███╗███████╗
-██╔══██╗██╔══██╗██╔═══██╗██║   ██║╚══██╔══╝     ████╗ ████║██╔════╝
-███████║██████╔╝██║   ██║██║   ██║   ██║        ██╔████╔██║█████╗
-██╔══██║██╔══██╗██║   ██║██║   ██║   ██║        ██║╚██╔╝██║██╔══╝
-██║  ██║██████╔╝╚██████╔╝╚██████╔╝   ██║        ██║ ╚═╝ ██║███████╗
-╚═╝  ╚═╝╚═════╝  ╚═════╝  ╚═════╝    ╚═╝        ╚═╝     ╚═╝╚══════╝</pre>
-
-          <div class="terminal__prompt">
-            <span class="terminal__prompt-user">user@luishenriquez:~$</span>
-            <span>cat about_me.txt</span>
-          </div>
-
-          <h2 class="terminal__heading">&gt; INITIALIZING ABOUT_ME.TXT...</h2>
-
-          <div class="terminal__description">
-            <p class="terminal__description-text">
-              <!-- Content loaded dynamically from resume.json -->
-              <span class="terminal__cursor" aria-hidden="true"></span>
-            </p>
-          </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section id="experience" class="terminal__section">
-          <div class="terminal__prompt">
-            <span class="terminal__prompt-user">user@luishenriquez:~$</span>
-            <span>./experience.sh --verbose</span>
-          </div>
-
-          <div class="terminal__timeline">
-            <!-- Content loaded dynamically from resume.json -->
-          </div>
-        </section>
-
-        <!-- Education Section -->
-        <section id="education" class="terminal__section">
-          <div class="terminal__prompt">
-            <span class="terminal__prompt-user">user@luishenriquez:~$</span>
-            <span>tail -n 5 education.log</span>
-          </div>
-
-          <div class="terminal__timeline">
-            <!-- Content loaded dynamically from resume.json -->
-          </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="terminal__section">
-          <div class="terminal__prompt">
-            <span class="terminal__prompt-user">user@luishenriquez:~$</span>
-            <span>cat skills.config | grep -E "^[A-Z]"</span>
-          </div>
-
-          <div class="terminal__config-box">
-            <div class="terminal__config-grid">
-              <!-- Content loaded dynamically from resume.json -->
-            </div>
-          </div>
-        </section>
-
-        <!-- Soft Skills Section -->
-        <section id="soft-skills" class="terminal__section">
-          <div class="terminal__prompt">
-            <span class="terminal__prompt-user">user@luishenriquez:~$</span>
-            <span>grep -v "^#" soft_skills.cfg</span>
-          </div>
-
-          <div class="terminal__config-box">
-            <div class="terminal__config-grid">
-              <!-- Content loaded dynamically from resume.json -->
-            </div>
-          </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="terminal__section">
-          <div class="terminal__prompt">
-            <span class="terminal__prompt-user">user@luishenriquez:~$</span>
-            <span>tree ./projects</span>
-          </div>
-
-          <div class="terminal__table-container">
-            <table class="terminal__table">
-              <thead>
-                <tr>
-                  <th scope="col">Perms</th>
-                  <th scope="col">Project Name</th>
-                  <th scope="col">Size</th>
-                  <th scope="col">Action</th>
-                </tr>
-              </thead>
-              <tbody>
-                <!-- Content loaded dynamically from resume.json -->
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- Certifications Section -->
-        <section id="certifications" class="terminal__section">
-          <div class="terminal__prompt">
-            <span class="terminal__prompt-user">user@luishenriquez:~$</span>
-            <span>ls -lh ./certs --verify</span>
-          </div>
-
-          <div class="terminal__table-container">
-            <table class="terminal__table">
-              <thead>
-                <tr>
-                  <th scope="col">License ID</th>
-                  <th scope="col">Issuer</th>
-                  <th scope="col">Status</th>
-                  <th scope="col">Date</th>
-                </tr>
-              </thead>
-              <tbody>
-                <!-- Content loaded dynamically from resume.json -->
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- Languages Section -->
-        <section id="languages" class="terminal__section">
-          <div class="terminal__prompt">
-            <span class="terminal__prompt-user">user@luishenriquez:~$</span>
-            <span>cat languages.config</span>
-          </div>
-
-          <div class="terminal__table-container">
-            <table class="terminal__table">
-              <thead>
-                <tr>
-                  <th scope="col">Name</th>
-                  <th scope="col">Level</th>
-                </tr>
-              </thead>
-              <tbody id="languages-tbody">
-                <!-- Content loaded dynamically from resume.json -->
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-      </div>
-    </main>
-  </div>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="footer__left">
-      <div class="footer__item">
-        <span class="material-symbols-outlined footer__item-icon">database</span>
-        <span>DB: CONNECTED</span>
-      </div>
-      <div class="footer__item">
-        <span class="material-symbols-outlined footer__item-icon">lan</span>
-        <span>IP: 192.168.1.104</span>
-      </div>
-      <div class="footer__item">
-        <span class="material-symbols-outlined footer__item-icon">speed</span>
-        <span>LATENCY: 24ms</span>
-      </div>
-    </div>
-
-    <div class="footer__right">
-      <span>ENCODING: UTF-8</span>
-      <span class="footer__mode">MODE: SUPERUSER</span>
-      <time id="clock" aria-live="polite">12:00:00 PM</time>
     </div>
   </footer>
-
-  <!-- Scripts -->
-  <script type="module" src="js/main.js"></script>
 </body>
 </html>

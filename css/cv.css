@@ -1,0 +1,42 @@
+/* CV: sober on purpose, one column, made to print and to be read by ATS */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #f3e9e2; color: #1d1a22; font: 15px/1.6 Figtree, 'Segoe UI', Roboto, Arial, sans-serif; }
+h1, h2, h3, p, ul { margin: 0; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+
+.cv-actions { position: sticky; top: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px max(4vw, 16px); background: #33203c; color: #fff; }
+.cv-actions__back { margin-right: auto; padding: 10px 0; font-weight: 600; }
+.cv-actions button { min-height: 44px; padding: 0 18px; border: 2px solid #ffffff80; border-radius: 999px; background: none; color: #fff; font: 600 15px Figtree, sans-serif; cursor: pointer; }
+.cv-actions .cv-actions__print { border-color: #ffe08a; background: #ffe08a; color: #33203c; }
+
+.cv { max-width: 850px; margin: 32px auto; padding: clamp(24px, 5vw, 52px); background: #fff; }
+.cv__header { display: flex; justify-content: space-between; gap: 24px; padding-bottom: 18px; border-bottom: 2px solid #33203c; }
+.cv h1 { font-size: 34px; line-height: 1.1; letter-spacing: -.02em; }
+.cv__title { margin: 6px 0; font-size: 18px; font-weight: 600; }
+.cv__contact { display: flex; flex-wrap: wrap; gap: 2px 18px; }
+.cv__photo { flex: none; width: 100px; height: 100px; border-radius: 10px; object-fit: cover; }
+.cv__error { margin-top: 20px; font-weight: 600; }
+
+.cv section { margin-top: 24px; }
+.cv h2 { margin-bottom: 10px; padding-bottom: 4px; border-bottom: 1px solid #d9cfd6; color: #5a2f4e; font-size: 18px; }
+.cv h3 { font-size: 16px; }
+.cv article + article { margin-top: 16px; }
+.cv ul { padding-left: 18px; }
+.cv__row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 16px; }
+.cv__company { margin-bottom: 4px; font-weight: 500; }
+.cv__muted, .cv__row p { color: #5b5462; }
+
+@media print {
+  @page { margin: .45in .5in; size: letter; }
+  body { background: #fff; font-size: 10pt; line-height: 1.4; }
+  .cv-actions { display: none; }
+  .cv { max-width: none; margin: 0; padding: 0; }
+  .cv h1 { font-size: 20pt; }
+  .cv h2 { font-size: 12pt; break-after: avoid; }
+  .cv h3 { font-size: 10.5pt; }
+  .cv section { margin-top: 10pt; }
+  .cv article { break-inside: avoid; }
+  .cv article + article { margin-top: 7pt; }
+}

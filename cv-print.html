@@ -1,115 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Resume - Senior Software Developer">
-  <title>Resume | Luis Henriquez</title>
-
-  <!-- Fonts -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV, Luis Henriquez</title>
+  <meta name="description" content="CV of Luis Henriquez, senior backend engineer in Bogotá.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&display=swap" rel="stylesheet">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="css/cv-print.css">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/cv.css">
+  <script type="module" src="js/cv.js"></script>
 </head>
 <body>
-  <!-- Action Button (hidden in print) -->
-  <div class="cv-actions no-print">
-    <button type="button" class="cv-actions__btn cv-actions__btn--print" id="print-btn">
-      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="6 9 6 2 18 2 18 9"></polyline>
-        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
-        <rect x="6" y="14" width="12" height="8"></rect>
-      </svg>
-      Print
-    </button>
-  </div>
+  <nav class="cv-actions">
+    <a class="cv-actions__back" href="index.html" data-keep-lang data-text="ui.cvBack">Back to the site</a>
+    <button type="button" id="lang" lang="es" data-to="es">Español</button>
+    <button type="button" class="cv-actions__print" id="print" data-text="ui.cvPrint">Print or save as PDF</button>
+  </nav>
 
-  <!-- CV Content -->
-  <div class="cv" id="cv-content">
-    <!-- Header -->
+  <main class="cv">
     <header class="cv__header">
-      <div class="cv__header-content">
-        <h1 class="cv__name" id="cv-name">Loading...</h1>
-        <p class="cv__title" id="cv-title"></p>
-        <p class="cv__location" id="cv-location"></p>
-        <div class="cv__contact" id="cv-contact">
-          <!-- Contact info loaded dynamically -->
-        </div>
+      <div>
+        <h1 data-text="profile.name">Luis Henriquez</h1>
+        <p class="cv__title" data-text="profile.cvTitle">Senior Backend Engineer</p>
+        <p data-text="profile.location">Bogotá, Colombia</p>
+        <p class="cv__contact"><a href="mailto:luisferhenriquez@gmail.com">luisferhenriquez@gmail.com</a> <a href="https://www.linkedin.com/in/luisferhenriquez/">linkedin.com/in/luisferhenriquez</a> <a href="https://github.com/bikerlfh">github.com/bikerlfh</a></p>
       </div>
-      <div class="cv__avatar" id="cv-avatar"></div>
+      <img class="cv__photo" id="photo" hidden alt="" width="100" height="100">
     </header>
-
-    <!-- Summary -->
-    <section class="cv__section">
-      <h2 class="cv__section-title">Professional Summary</h2>
-      <p class="cv__summary" id="cv-summary"></p>
-    </section>
-
-    <!-- Experience -->
-    <section class="cv__section">
-      <h2 class="cv__section-title">Professional Experience</h2>
-      <div id="cv-experience">
-        <!-- Experience loaded dynamically -->
-      </div>
-    </section>
-
-    <!-- Technical Skills -->
-    <section class="cv__section">
-      <h2 class="cv__section-title">Technical Skills</h2>
-      <div class="cv__skills" id="cv-skills">
-        <!-- Skills loaded dynamically -->
-      </div>
-    </section>
-
-    <!-- Soft Skills -->
-    <section class="cv__section">
-      <h2 class="cv__section-title">Soft Skills</h2>
-      <div class="cv__soft-skills" id="cv-soft-skills">
-        <!-- Soft skills loaded dynamically -->
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section class="cv__section">
-      <h2 class="cv__section-title">Key Projects</h2>
-      <div id="cv-projects">
-        <!-- Projects loaded dynamically -->
-      </div>
-    </section>
-
-    <!-- Education -->
-    <section class="cv__section">
-      <h2 class="cv__section-title">Education</h2>
-      <div id="cv-education">
-        <!-- Education loaded dynamically -->
-      </div>
-    </section>
-
-    <!-- Certifications -->
-    <section class="cv__section">
-      <h2 class="cv__section-title">Certifications</h2>
-      <div class="cv__certifications" id="cv-certifications">
-        <!-- Certifications loaded dynamically -->
-      </div>
-    </section>
-
-    <!-- Languages -->
-    <section class="cv__section">
-      <h2 class="cv__section-title">Languages</h2>
-      <div class="cv__languages" id="cv-languages">
-        <!-- Languages loaded dynamically -->
-      </div>
-    </section>
-  </div>
-
-  <!-- Scripts -->
-  <script type="module" src="js/cv-print.js"></script>
+    <p class="cv__error" id="load-error" role="alert" hidden data-text="ui.loadError">The rest of this page could not load. You can still reach me by email or on LinkedIn.</p>
+    <div id="cv-body"></div>
+  </main>
 </body>
 </html>

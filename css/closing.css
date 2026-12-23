@@ -1,0 +1,23 @@
+/* Tools, background and contact */
+#tools { padding-top: 0; }
+.tools { margin-top: 30px; }
+.tools__row { display: grid; grid-template-columns: 1fr 2.6fr; gap: 8px 40px; padding: 22px 0; border-top: 2px solid #ffffff2e; }
+.tools__row h3 { font: 600 17px/1.55 var(--body); letter-spacing: 0; }
+.tools__row ul { display: flex; flex-wrap: wrap; gap: 6px 30px; }
+.tools__row li { font: 700 clamp(22px, 2.4vw, 30px)/1.2 var(--title); }
+
+.background { background: #f3bd6b; color: #2c1530; }
+.background__list { display: grid; grid-template-columns: 1.2fr 1.5fr .8fr; gap: 34px 48px; margin-top: 34px; }
+.background__list h3 { margin-bottom: 16px; font-size: 26px; }
+.background__list li + li { margin-top: 14px; }
+.background__list strong { display: block; font-weight: 600; }
+
+.contact__inner { display: flex; flex-wrap: wrap; align-items: center; gap: 28px 44px; }
+.contact__photo { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; }
+.contact__mail { display: inline-block; margin-top: 12px; color: var(--light); font: 700 clamp(23px, 5vw, 66px)/1.1 var(--title); overflow-wrap: anywhere; }
+.contact .button { border-color: var(--light); color: var(--light); }
+.contact .button:hover { background: var(--light); color: var(--rock); }
+
+@media (max-width: 860px) {
+  .tools__row, .background__list { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,49 @@
+/* Above ground: menu, introduction and the city */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(#ff9e80, #ffc9a3 45%, #ffe3bd 70%);
+  color: var(--night);
+}
+.hero__band { position: relative; padding-top: 14px; padding-bottom: clamp(290px, 31vw, 450px); }
+.hero__city { position: absolute; left: 0; bottom: 0; width: 100%; height: clamp(300px, 40vw, 560px); }
+
+.menu { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; margin-bottom: clamp(20px, 3vw, 40px); }
+.menu a { padding: 10px 0; font-weight: 600; text-decoration: none; }
+.menu a:hover { text-decoration: underline; }
+.menu .menu__name { margin-right: auto; }
+.menu__lang {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 2px solid;
+  border-radius: 999px;
+  background: none;
+  color: inherit;
+  font: 600 16px var(--body);
+  cursor: pointer;
+}
+.menu__lang:hover { background: var(--night); color: #fff; }
+
+.hero h1 { max-width: 9.5em; font-size: clamp(44px, 6.6vw, 92px); }
+.hero__role { margin-top: 18px; font: 700 clamp(21px, 2.1vw, 28px)/1.2 var(--title); }
+.hero__lead { max-width: 33em; margin-top: 6px; font-size: clamp(17px, 1.5vw, 20px); }
+.hero .button { border-color: var(--night); }
+.hero .button--solid { background: var(--night); color: #fff; }
+.hero .button:hover { background: #5a2f4e; border-color: #5a2f4e; color: #fff; }
+
+@media (max-width: 600px) {
+  .menu { position: relative; gap: 0 18px; }
+  .menu .menu__name { flex-basis: 100%; margin: 0; }
+  .menu__lang { position: absolute; right: 0; top: 0; }
+}
+
+/* Going down: far layers sink more, the cable car rides to the city.
+   Browsers without scroll timelines show the scene at rest. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    .scene-layer { animation: sink 1s linear both; animation-timeline: scroll(root); animation-range: 0 100vh; }
+    .cabin { animation: ride 1s linear both; animation-timeline: scroll(root); animation-range: 0 85vh; }
+  }
+}
+@keyframes sink { to { transform: translateY(var(--d)); } }
+@keyframes ride { to { transform: translate(-172px, 164px); } }

@@ -1,0 +1,54 @@
+/* Shared rules: colours, type, bands, buttons */
+:root {
+  --rock: #1d2b3a;
+  --night: #33203c;
+  --light: #ffe08a;
+  --title: Gabarito, 'Trebuchet MS', system-ui, sans-serif;
+  --body: Figtree, system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: var(--rock);
+  color: #fff;
+  font: 17px/1.55 var(--body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3, h4 { font-family: var(--title); font-weight: 700; line-height: 1.02; letter-spacing: -.015em; }
+h2 { font-size: clamp(36px, 5vw, 64px); }
+a { color: inherit; }
+svg { display: block; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+.band { padding: clamp(40px, 6vw, 88px) max(5vw, 18px); }
+.inner { max-width: 1180px; margin: auto; }
+
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.button {
+  padding: 13px 22px;
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.load-error { padding: 28px max(5vw, 18px); background: #5a2f4e; font-size: 19px; }
+
+.skip { position: absolute; left: 12px; top: -80px; z-index: 10; padding: 12px 18px; border-radius: 8px; background: var(--night); }
+.skip:focus { top: 12px; }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

@@ -1,0 +1,199 @@
+{
+  "profile": {
+    "name": "Luis Henriquez",
+    "role": "Luis Henriquez, ingeniería backend senior en Bogotá",
+    "headline": "Construyo la parte que no ves",
+    "lead": "Mis sistemas están debajo de productos de crédito en seis países. Baja para ver qué los sostiene.",
+    "cvTitle": "Ingeniería backend senior, Python y Django, liderazgo técnico",
+    "location": "Bogotá, Colombia",
+    "photo": "",
+    "email": "luisferhenriquez@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/luisferhenriquez/",
+    "github": "https://github.com/bikerlfh"
+  },
+  "summary": "Ingeniería de sistemas con foco en backend: diseño, desarrollo y mantenimiento de sistemas desde 2013, sobre todo en entornos financieros de alta transaccionalidad. Amplia experiencia en Python, Django y arquitecturas en la nube, con una base sólida en bases de datos relacionales y no relacionales. Experiencia en el diseño de APIs y servicios críticos que soportan operaciones financieras complejas en entornos de producción exigentes.",
+  "experience": [
+    {
+      "id": "mo",
+      "year": "2020",
+      "date": "Feb 2020 – actualidad",
+      "company": "MO",
+      "companyFull": "MO Credit Management Platform",
+      "role": "Backend Developer V",
+      "summary": "APIs en Python y Django para clientes de crédito en seis países. Ascenso de Backend Developer III a V. Creación de la librería Flow Manager y gestión de los despliegues en AWS.",
+      "description": "Ascenso de Backend Developer III a V. Diseño y mantenimiento de sistemas backend y APIs en Python y Django para clientes en Estados Unidos, Colombia, México, Perú, Ecuador y República Dominicana. Liderazgo del diseño técnico, con foco en escalabilidad y seguridad. Creación de la librería Flow Manager, que redujo el tiempo de desarrollo. Gestión de despliegues en AWS (RDS, Lambda, SQS, S3, CloudWatch, DynamoDB).",
+      "object": "countries",
+      "objectAlt": "Tuberías desde MO hacia Estados Unidos, México, República Dominicana, Colombia, Ecuador y Perú",
+      "objectLabels": ["MO", "Estados Unidos", "México", "República Dominicana", "Colombia", "Ecuador", "Perú"]
+    },
+    {
+      "id": "finandina",
+      "year": "2019",
+      "date": "May 2019 – feb 2020",
+      "company": "Banco Finandina",
+      "companyFull": "Banco Finandina S.A.",
+      "role": "Desarrollo de integración y liderazgo técnico",
+      "summary": "Liderazgo de un equipo de cinco en la plataforma IBM Integration Bus del banco. Creación de AutoDeployIIB, que redujo en un 90 % los tiempos de despliegue.",
+      "description": "Liderazgo técnico de la plataforma de integración empresarial del banco (IBM Integration Bus v10, WebSphere Message Broker), con un equipo de cinco personas. Diseño de servicios de integración con ESQL y Java sobre HTTP/HTTPS, SOAP, REST, AS400 y SQL Server. Creación de la herramienta AutoDeployIIB, que redujo en un 90 % los tiempos de despliegue.",
+      "object": "bus",
+      "objectAlt": "Tuberías que unen AS400, SOAP, REST y SQL Server a través de IBM Integration Bus",
+      "objectLabels": ["IBM Integration Bus", "AS400", "SOAP, REST", "SQL Server"]
+    },
+    {
+      "id": "periferia",
+      "year": "2018",
+      "date": "Jul 2018 – may 2019",
+      "company": "Periferia IT",
+      "companyFull": "Periferia IT (Banco Finandina)",
+      "role": "Consultoría de integración",
+      "summary": "Diseño de servicios de integración SOAP para comunicaciones bancarias seguras, conectando AS400 y SQL Server.",
+      "description": "Consultoría externa en servicios de integración empresarial sobre IBM Integration Bus v10. Análisis y diseño de servicios de integración SOAP para comunicaciones bancarias seguras. Desarrollo de servicios con ESQL y Java, integrando HTTP/HTTPS, AS400 y SQL Server.",
+      "object": "vault",
+      "objectAlt": "",
+      "objectLabels": []
+    },
+    {
+      "id": "neubs",
+      "year": "2017",
+      "date": "Ene 2017 – jul 2018",
+      "company": "NEUBS",
+      "companyFull": "NEUBS S.A.S.",
+      "role": "Cofundación y dirección de desarrollo",
+      "summary": "Cofundación de la empresa y coordinación del desarrollo: APIs en Django, apps en React Native y despliegues en AWS.",
+      "description": "Cofundación de la empresa y coordinación del desarrollo. Diseño de esquemas de bases de datos en PostgreSQL y SQL Server. Desarrollo de aplicaciones web y APIs con Python, Django y Django REST Framework. Creación de apps móviles para iOS y Android con React Native. Despliegue de aplicaciones en AWS.",
+      "object": "sprout",
+      "objectAlt": "",
+      "objectLabels": []
+    },
+    {
+      "id": "roa",
+      "year": "2014",
+      "date": "Jul 2014 – jul 2017",
+      "company": "Roa Florhuila",
+      "companyFull": "Organización Roa Florhuila S.A.",
+      "role": "Análisis y programación",
+      "summary": "Desarrollo de módulos del ERP para activos fijos, transporte y mantenimiento en C# y SQL Server.",
+      "description": "Desarrollo de módulos para el ERP de la empresa (ARSYS): gestión de activos fijos, gestión de transporte (con integración al RNDC) y gestión de mantenimiento. Servicios backend con C#, .NET y Entity Framework. Trabajo extenso con SQL Server (2008 R2, 2012, 2014).",
+      "object": "truck",
+      "objectAlt": "",
+      "objectLabels": []
+    },
+    {
+      "id": "conexion",
+      "year": "2013",
+      "date": "Dic 2013 – jul 2014",
+      "company": "Conexión Salud",
+      "companyFull": "Conexión Salud S.A.S.",
+      "role": "Desarrollo de software",
+      "summary": "Aplicaciones web para el sector salud en PHP y .NET.",
+      "description": "Desarrollo de software para el sector salud. Creación de aplicaciones web con PHP (Zend Framework 2) y .NET (C#, VB.NET, ASP.NET). Diseño de esquemas de bases de datos en SQL Server, PostgreSQL y MySQL. Trabajo en entornos ágiles con Scrum.",
+      "object": "monitor",
+      "objectAlt": "",
+      "objectLabels": []
+    }
+  ],
+  "featured": "flow-manager",
+  "projects": [
+    {
+      "id": "flow-manager",
+      "name": "Flow Manager",
+      "summary": "Una librería que convierte las integraciones con clientes en flujos configurables y reutilizables, para que las nuevas tomen mucho menos tiempo de desarrollo.",
+      "tech": ["Python", "Django", "PostgreSQL", "AWS", "Celery", "Docker"],
+      "case": {
+        "intro": "Una librería de Python que creé en MO y que convierte las integraciones con clientes en configuración.",
+        "problem": "Cada cliente y cada región necesita sus propias integraciones, y construir cada una desde cero es lento.",
+        "decision": "Describir cada integración como un flujo configurable hecho de piezas reutilizables, en lugar de escribir código nuevo.",
+        "result": "Mucho menos tiempo de desarrollo para integraciones nuevas, en varios clientes y regiones.",
+        "diagram": {
+          "alt": "Diagrama: cada cliente tiene la configuración de su flujo. Flow Manager la lee, ejecuta pasos reutilizables y se conecta con los sistemas de ese cliente.",
+          "from": ["Flujo del cliente A", "Flujo del cliente B", "Flujo del cliente C"],
+          "title": "Flow Manager",
+          "steps": ["Lee la configuración", "Ejecuta pasos reutilizables"],
+          "to": ["Sistemas del cliente A", "Sistemas del cliente B", "Sistemas del cliente C"]
+        }
+      }
+    },
+    {
+      "id": "proxy-layer",
+      "name": "Dynamic Proxy Layer",
+      "summary": "Gestiona la comunicación entre los sistemas internos y las plataformas de los clientes, y los mantiene desacoplados.",
+      "tech": ["Python", "Django REST Framework", "AWS", "DynamoDB", "Docker"]
+    },
+    {
+      "id": "autodeployiib",
+      "name": "AutoDeployIIB",
+      "summary": "Despliegues automáticos para los servicios de IBM Integration Bus de un banco: más de un 90 % más rápidos y con muchos menos errores manuales.",
+      "tech": ["C#", ".NET Framework", "IBM Integration Bus", "ESQL", "SQL Server"],
+      "case": {
+        "intro": "Una herramienta que creé en Banco Finandina para desplegar servicios de IBM Integration Bus.",
+        "problem": "Cada despliegue tenía muchos componentes, lo que lo hacía lento y propenso a errores humanos.",
+        "decision": "Automatizar todo el despliegue con una herramienta propia.",
+        "result": "Los tiempos de despliegue bajaron más de un 90 %, con muchos menos errores manuales."
+      }
+    },
+    {
+      "id": "arsys",
+      "name": "Módulos del ERP ARSYS",
+      "summary": "Activos fijos, transporte y mantenimiento para una gran empresa colombiana.",
+      "tech": ["C#", ".NET Framework", "Entity Framework", "SQL Server"]
+    }
+  ],
+  "skills": [
+    { "group": "Lenguajes y frameworks", "items": ["Python", "Django", "Django REST Framework", "C#", ".NET", "JavaScript", "React", "React Native"] },
+    { "group": "Datos", "items": ["PostgreSQL", "SQL Server", "MySQL", "MongoDB", "DynamoDB"] },
+    { "group": "Nube y entrega", "items": ["AWS", "Docker", "CI/CD"] },
+    { "group": "Integración", "items": ["IBM Integration Bus", "ESQL", "SOAP", "REST"] }
+  ],
+  "softSkills": ["Liderazgo técnico", "Mentoría de equipos", "Diseño de arquitectura", "Revisión de código", "Agilidad y Scrum", "Comunicación con las partes interesadas", "Colaboración entre áreas", "Documentación técnica"],
+  "education": [
+    {
+      "date": "2009 – 2013",
+      "degree": "Ingeniería de Sistemas",
+      "institution": "Corporación Universitaria del Huila, Corhuila",
+      "place": "Neiva, Colombia"
+    }
+  ],
+  "certifications": [
+    { "name": "Claude Code", "issuer": "Platzi", "date": "ene 2026" },
+    { "name": "Embeddings y bases de datos vectoriales para NLP", "issuer": "Platzi", "date": "dic 2025" },
+    { "name": "TensorFlow para Deep Learning con Python", "issuer": "Udemy", "date": "ago 2023" }
+  ],
+  "languages": [
+    { "name": "Español", "level": "Nativo" },
+    { "name": "Inglés", "level": "B2, profesional" }
+  ],
+  "ui": {
+    "skip": "Saltar al contenido",
+    "navExperience": "Experiencia",
+    "navWork": "Proyectos",
+    "navContact": "Contacto",
+    "viewCv": "Ver CV",
+    "getInTouch": "Escríbeme",
+    "jumpToYear": "Ir a un año",
+    "workTitle": "Lo que hay ahí abajo",
+    "problem": "El problema",
+    "decision": "La decisión",
+    "result": "El resultado",
+    "toolsTitle": "Con qué excavo",
+    "backgroundTitle": "Donde empezó todo",
+    "education": "Educación",
+    "certifications": "Certificaciones",
+    "languages": "Idiomas",
+    "contactLead": "¿Quieres cavar más hondo?",
+    "cv": "CV",
+    "loadError": "El resto de la página no cargó. Puedes escribirme por correo o por LinkedIn.",
+    "cvPageTitle": "CV",
+    "cvPrint": "Imprimir o guardar en PDF",
+    "cvBack": "Volver al sitio",
+    "cvSummary": "Perfil profesional",
+    "cvExperience": "Experiencia profesional",
+    "cvSkills": "Habilidades técnicas",
+    "cvSoftSkills": "Habilidades profesionales",
+    "cvProjects": "Proyectos destacados",
+    "cvTech": "Tecnologías"
+  },
+  "meta": {
+    "title": "Luis Henriquez, ingeniería backend senior",
+    "description": "Ingeniería backend senior en Bogotá. Sistemas en Python y Django debajo de productos de crédito en seis países."
+  }
+}

@@ -1,261 +1,199 @@
 {
   "profile": {
-    "name": "LUIS HENRIQUEZ",
-    "title": "Senior Backend Developer",
-    "header_title": "SENIOR_DEV://",
-    "headline": "Senior Computer Engineer | Python & Django | Tech Lead",
-    "currentPosition": "Backend Developer V @ MO",
-    "location": "Bogota, Colombia",
-    "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQFVtCRelnoOJQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1578405592743?e=1770854400&v=beta&t=xkxVhMVCNQMYghbaXuPqQDAeqJSwBqHE9CmO1SRbwps",
-    "systemVersion": "1.0.5",
-    "contact": {
-      "phone": "",
-      "email": "luisferhenriquez@gmail.com"
-    },
-    "socialLinks": {
-      "linkedin": "https://www.linkedin.com/in/luisferhenriquez/",
-      "github": "https://github.com/bikerlfh",
-      "email": "luisferhenriquez@gmail.com"
-    }
+    "name": "Luis Henriquez",
+    "role": "Luis Henriquez, senior backend engineer in Bogotá",
+    "headline": "I build the part you don’t see",
+    "lead": "My systems sit underneath credit products in six countries. Scroll down to see what holds them up.",
+    "cvTitle": "Senior Backend Engineer, Python and Django, Technical Lead",
+    "location": "Bogotá, Colombia",
+    "photo": "",
+    "email": "luisferhenriquez@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/luisferhenriquez/",
+    "github": "https://github.com/bikerlfh"
   },
-  "about": {
-    "description": "Senior Computer Engineer with 11+ years of experience designing, developing, and maintaining high-transaction backend systems in financial environments. Strong expertise in Python, Django, and cloud-based architectures, with a solid background in relational and non-relational databases.",
-    "secondaryDescription": "Specialized in building scalable, secure, and high-performance systems. Extensive experience designing APIs and mission-critical backend services that support complex financial operations and demanding production environments."
-  },
+  "summary": "Senior computer engineer designing, developing and maintaining backend systems since 2013, with a focus on high-transaction financial environments. Strong expertise in Python, Django and cloud-based architectures, with a solid background in relational and non-relational databases. Experienced in designing APIs and mission-critical services that support complex financial operations in demanding production environments.",
   "experience": [
     {
-      "date": "Jan 2022 - Present",
-      "role": "BACKEND DEVELOPER V",
-      "company": "MO Credit Management Platform",
-      "description": "Promoted from Backend Developer III to V. Designed and maintained backend systems and APIs using Python/Django for clients across US, Colombia, Mexico, Peru, Ecuador, and Dominican Republic. Led technical design ensuring scalability and security. Created Flow Manager library reducing development time. Managed AWS deployments (RDS, Lambda, SQS, S3, CloudWatch, DynamoDB).",
-      "current": true
+      "id": "mo",
+      "year": "2020",
+      "date": "Feb 2020 – Present",
+      "company": "MO",
+      "companyFull": "MO Credit Management Platform",
+      "role": "Backend Developer V",
+      "summary": "Python and Django APIs for credit clients in six countries. Promoted from Backend Developer III to V. Created the Flow Manager library and manages AWS deployments.",
+      "description": "Promoted from Backend Developer III to V. Design and maintenance of backend systems and APIs using Python and Django for clients across the United States, Colombia, Mexico, Peru, Ecuador and the Dominican Republic. Led technical design with a focus on scalability and security. Created the Flow Manager library, reducing development time. Managed AWS deployments (RDS, Lambda, SQS, S3, CloudWatch, DynamoDB).",
+      "object": "countries",
+      "objectAlt": "Pipes from MO to the United States, Mexico, the Dominican Republic, Colombia, Ecuador and Peru",
+      "objectLabels": ["MO", "United States", "Mexico", "Dominican Republic", "Colombia", "Ecuador", "Peru"]
     },
     {
-      "date": "May 2019 - Feb 2020",
-      "role": "INTEGRATION DEVELOPER / TECHNICAL LEAD",
-      "company": "Banco Finandina S.A.",
-      "description": "Technical Lead for enterprise integration bus (IBM Integration Bus v10, WebSphere Message Broker), leading team of 5 engineers. Designed integration services using ESQL and Java across HTTP/HTTPS, SOAP, REST, AS400, SQL Server. Created AutoDeployIIB tool reducing deployment times by 90%.",
-      "current": false
+      "id": "finandina",
+      "year": "2019",
+      "date": "May 2019 – Feb 2020",
+      "company": "Banco Finandina",
+      "companyFull": "Banco Finandina S.A.",
+      "role": "Integration Developer, Technical Lead",
+      "summary": "Led five engineers on the bank’s IBM Integration Bus platform. Built AutoDeployIIB, which cut deployment times by 90%.",
+      "description": "Technical lead for the bank’s enterprise integration platform (IBM Integration Bus v10, WebSphere Message Broker), leading a team of five engineers. Designed integration services using ESQL and Java across HTTP/HTTPS, SOAP, REST, AS400 and SQL Server. Created the AutoDeployIIB tool, reducing deployment times by 90%.",
+      "object": "bus",
+      "objectAlt": "Pipes joining AS400, SOAP, REST and SQL Server through IBM Integration Bus",
+      "objectLabels": ["IBM Integration Bus", "AS400", "SOAP, REST", "SQL Server"]
     },
     {
-      "date": "Jul 2018 - May 2019",
-      "role": "INTEGRATION DEVELOPER CONSULTANT",
-      "company": "Periferia IT (Banco Finandina)",
-      "description": "External integration consultant contributing to enterprise integration services using IBM Integration Bus v10. Analyzed and designed SOAP-based integration services for secure banking communications. Developed services using ESQL and Java integrating HTTP/HTTPS, AS400, and SQL Server.",
-      "current": false
+      "id": "periferia",
+      "year": "2018",
+      "date": "Jul 2018 – May 2019",
+      "company": "Periferia IT",
+      "companyFull": "Periferia IT (Banco Finandina)",
+      "role": "Integration Consultant",
+      "summary": "Designed SOAP integration services for secure banking communications, connecting AS400 and SQL Server.",
+      "description": "External consultant contributing to enterprise integration services on IBM Integration Bus v10. Analyzed and designed SOAP-based integration services for secure banking communications. Developed services using ESQL and Java, integrating HTTP/HTTPS, AS400 and SQL Server.",
+      "object": "vault",
+      "objectAlt": "",
+      "objectLabels": []
     },
     {
-      "date": "Jan 2017 - Jul 2018",
-      "role": "Developer Manager",
-      "company": "NEUBS S.A.S",
-      "description": "Co-founded company and led development coordination. Designed database schemas using PostgreSQL and SQL Server. Developed web applications and APIs with Python, Django, and Django REST Framework. Built mobile apps for iOS/Android using React Native. Deployed applications on AWS.",
-      "current": false
+      "id": "neubs",
+      "year": "2017",
+      "date": "Jan 2017 – Jul 2018",
+      "company": "NEUBS",
+      "companyFull": "NEUBS S.A.S.",
+      "role": "Co-founder, Developer Manager",
+      "summary": "Co-founded the company and coordinated development: Django APIs, React Native apps and AWS deployments.",
+      "description": "Co-founded the company and led development coordination. Designed database schemas using PostgreSQL and SQL Server. Developed web applications and APIs with Python, Django and Django REST Framework. Built mobile apps for iOS and Android using React Native. Deployed applications on AWS.",
+      "object": "sprout",
+      "objectAlt": "",
+      "objectLabels": []
     },
     {
-      "date": "Jul 2014 - Jul 2017",
-      "role": "ANALYST PROGRAMMER",
-      "company": "Organizacion Roa Florhuila S.A.",
-      "description": "Developed enterprise ERP modules (ARSYS) including Fixed Assets Management, Transportation Management (RNDC integration), and Maintenance Management. Backend services with C# .NET and Entity Framework. Extensive work with SQL Server (2008 R2, 2012, 2014).",
-      "current": false
+      "id": "roa",
+      "year": "2014",
+      "date": "Jul 2014 – Jul 2017",
+      "company": "Roa Florhuila",
+      "companyFull": "Organización Roa Florhuila S.A.",
+      "role": "Analyst Programmer",
+      "summary": "Built ERP modules for fixed assets, transportation and maintenance in C# and SQL Server.",
+      "description": "Developed modules for the company’s ERP (ARSYS), including fixed assets management, transportation management (with RNDC integration) and maintenance management. Backend services with C#, .NET and Entity Framework. Extensive work with SQL Server (2008 R2, 2012, 2014).",
+      "object": "truck",
+      "objectAlt": "",
+      "objectLabels": []
     },
     {
-      "date": "Dec 2013 - Jul 2014",
-      "role": "SOFTWARE DEVELOPER",
-      "company": "Conexion Salud S.A.S.",
-      "description": "Developed software solutions for healthcare sector. Built web applications using PHP (Zend Framework 2) and .NET (C#, VB.NET, ASP.NET). Designed database schemas with SQL Server, PostgreSQL, and MySQL. Worked in Agile/Scrum environments.",
-      "current": false
+      "id": "conexion",
+      "year": "2013",
+      "date": "Dec 2013 – Jul 2014",
+      "company": "Conexión Salud",
+      "companyFull": "Conexión Salud S.A.S.",
+      "role": "Software Developer",
+      "summary": "Web applications for the healthcare sector in PHP and .NET.",
+      "description": "Developed software for the healthcare sector. Built web applications using PHP (Zend Framework 2) and .NET (C#, VB.NET, ASP.NET). Designed database schemas with SQL Server, PostgreSQL and MySQL. Worked in Agile/Scrum environments.",
+      "object": "monitor",
+      "objectAlt": "",
+      "objectLabels": []
     }
   ],
+  "featured": "flow-manager",
   "projects": [
     {
-      "name": "Flow_Manager_Library",
-      "permissions": "drwxr-xr-x",
-      "size": "2.4 MB",
-      "description": "Dynamic integration flow library that enables fully configurable and reusable integration workflows. Significantly reduced development time by providing a modular architecture for backend integrations across multiple clients and regions.",
-      "repoUrl": "",
-      "websiteUrl": "",
-      "skills": ["Python", "Django", "PostgreSQL", "AWS", "Celery", "Docker"]
+      "id": "flow-manager",
+      "name": "Flow Manager",
+      "summary": "A library that turns client integrations into configurable, reusable flows, so new ones take far less development time.",
+      "tech": ["Python", "Django", "PostgreSQL", "AWS", "Celery", "Docker"],
+      "case": {
+        "intro": "A Python library I created at MO that turns client integrations into configuration.",
+        "problem": "Each client and region needs its own integrations, and building every one from scratch is slow.",
+        "decision": "Describe each integration as a configurable flow made of reusable parts, instead of writing new code for it.",
+        "result": "Significantly less development time for new integrations, across multiple clients and regions.",
+        "diagram": {
+          "alt": "Diagram: each client has its own flow configuration. Flow Manager reads it, runs reusable steps and connects to that client’s systems.",
+          "from": ["Client A flow", "Client B flow", "Client C flow"],
+          "title": "Flow Manager",
+          "steps": ["Reads the configuration", "Runs reusable steps"],
+          "to": ["Client A systems", "Client B systems", "Client C systems"]
+        }
+      }
     },
     {
-      "name": "Dynamic_Proxy_Layer",
-      "permissions": "drwxr-xr-x",
-      "size": "1.8 MB",
-      "description": "Proxy layer designed to manage communication between internal systems and external client platforms. Improves flexibility, decoupling, and integration scalability for enterprise environments.",
-      "repoUrl": "",
-      "websiteUrl": "",
-      "skills": ["Python", "Django", "Django REST Framework", "REST APIs", "AWS" ,"DynamoDB", "Docker", "CI/CD"]
+      "id": "proxy-layer",
+      "name": "Dynamic Proxy Layer",
+      "summary": "Manages communication between internal systems and client platforms, keeping the two decoupled.",
+      "tech": ["Python", "Django REST Framework", "AWS", "DynamoDB", "Docker"]
     },
     {
+      "id": "autodeployiib",
       "name": "AutoDeployIIB",
-      "permissions": "-rwxr-xr-x",
-      "size": "856 KB",
-      "description": "Automated deployment tool for IBM Integration Bus services. Reduced deployment times by more than 90% and significantly minimized human error in complex multi-component deployments for banking environments.",
-      "repoUrl": "",
-      "websiteUrl": "",
-      "skills": ["C#", ".NET Framework", "IBM IIB", "ESQL", "Shell Scripting", "Json", "SQL Server"]
+      "summary": "Automated deployments for a bank’s IBM Integration Bus services: over 90% faster, with far fewer manual errors.",
+      "tech": ["C#", ".NET Framework", "IBM Integration Bus", "ESQL", "SQL Server"],
+      "case": {
+        "intro": "A tool I created at Banco Finandina to deploy IBM Integration Bus services.",
+        "problem": "Deployments involved many components, which made them slow and open to human error.",
+        "decision": "Automate the whole deployment with a dedicated tool.",
+        "result": "Deployment times fell by more than 90%, with far fewer manual errors."
+      }
     },
     {
-      "name": "ARSYS_ERP_Modules",
-      "permissions": "drwxr-xr-x",
-      "size": "45.2 MB",
-      "description": "Enterprise ERP modules including Fixed Assets Management, Transportation Management (with RNDC integration), and Maintenance Management. Built with C# .NET and SQL Server for a major Colombian corporation.",
-      "repoUrl": "",
-      "websiteUrl": "",
-      "skills": ["C#", ".NET Framework", "Entity Framework", "SQL Server", "TFVC"]
+      "id": "arsys",
+      "name": "ARSYS ERP modules",
+      "summary": "Fixed assets, transportation and maintenance for a major Colombian company.",
+      "tech": ["C#", ".NET Framework", "Entity Framework", "SQL Server"]
     }
   ],
   "skills": [
-    {
-      "category": "LANG",
-      "name": "Python",
-      "level": 95
-    },
-    {
-      "category": "LANG",
-      "name": "Django/DRF",
-      "level": 95
-    },
-    {
-      "category": "LANG",
-      "name": "C#/.NET",
-      "level": 80
-    },
-    {
-      "category": "LANG",
-      "name": "JavaScript",
-      "level": 75
-    },
-    {
-      "category": "DB",
-      "name": "PostgreSQL",
-      "level": 90
-    },
-    {
-      "category": "DB",
-      "name": "SQL Server",
-      "level": 90
-    },
-    {
-      "category": "DB",
-      "name": "MySQL/MongoDB",
-      "level": 80
-    },
-    {
-      "category": "CLOUD",
-      "name": "AWS Services",
-      "level": 85
-    },
-    {
-      "category": "INFRA",
-      "name": "Docker",
-      "level": 80
-    },
-    {
-      "category": "INFRA",
-      "name": "CI/CD Pipelines",
-      "level": 80
-    },
-    {
-      "category": "FRONT",
-      "name": "React/React Native",
-      "level": 70
-    },
-    {
-      "category": "INTEG",
-      "name": "IBM IIB/ESQL",
-      "level": 85
-    }
+    { "group": "Languages and frameworks", "items": ["Python", "Django", "Django REST Framework", "C#", ".NET", "JavaScript", "React", "React Native"] },
+    { "group": "Data", "items": ["PostgreSQL", "SQL Server", "MySQL", "MongoDB", "DynamoDB"] },
+    { "group": "Cloud and delivery", "items": ["AWS", "Docker", "CI/CD"] },
+    { "group": "Integration", "items": ["IBM Integration Bus", "ESQL", "SOAP", "REST"] }
   ],
-  "softSkills": [
-    {
-      "id": "0x01",
-      "name": "TECHNICAL_LEADERSHIP",
-      "status": "ENABLED"
-    },
-    {
-      "id": "0x02",
-      "name": "TEAM_MENTORING",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "0x03",
-      "name": "ARCHITECTURE_DESIGN",
-      "status": "RUNNING"
-    },
-    {
-      "id": "0x04",
-      "name": "CODE_REVIEW_MGR",
-      "status": "SYNCED"
-    },
-    {
-      "id": "0x05",
-      "name": "AGILE_SCRUM",
-      "status": "OPTIMIZED"
-    },
-    {
-      "id": "0x06",
-      "name": "STAKEHOLDER_COMM",
-      "status": "READY"
-    },
-    {
-      "id": "0x07",
-      "name": "CROSS_FUNC_COLLAB",
-      "status": "ENABLED"
-    },
-    {
-      "id": "0x08",
-      "name": "TECH_DOCUMENTATION",
-      "status": "ACTIVE"
-    }
-  ],
+  "softSkills": ["Technical leadership", "Team mentoring", "Architecture design", "Code review", "Agile and Scrum", "Stakeholder communication", "Cross-functional collaboration", "Technical documentation"],
   "education": [
     {
-      "date": "2009-2013",
+      "date": "2009 – 2013",
       "degree": "Computer Engineering",
-      "institution": "Corporacion Universitaria del Huila - Corhuila",
-      "description": "Neiva, Colombia. Focus on software development and systems engineering.",
-      "current": true
+      "institution": "Corporación Universitaria del Huila, Corhuila",
+      "place": "Neiva, Colombia"
     }
   ],
   "certifications": [
-    {
-      "licenseId": "Claude Code",
-      "issuer": "Platzi",
-      "status": "Verified",
-      "date": "2026-01"
-    },
-    {
-      "licenseId": "Embeddings and vectorial database for NLP",
-      "issuer": "Platzi",
-      "status": "Verified",
-      "date": "2025-12"
-    },
-    {
-      "licenseId": "Tensorflow for Deep Learning and Python",
-      "issuer": "Udemy",
-      "status": "Verified",
-      "date": "2023-08"
-    }
+    { "name": "Claude Code", "issuer": "Platzi", "date": "Jan 2026" },
+    { "name": "Embeddings and vector databases for NLP", "issuer": "Platzi", "date": "Dec 2025" },
+    { "name": "TensorFlow for Deep Learning with Python", "issuer": "Udemy", "date": "Aug 2023" }
   ],
   "languages": [
-    {
-      "name": "English",
-      "level": "B2 - Professional"
-    },
-    {
-      "name": "Spanish",
-      "level": "Native"
-    }
+    { "name": "Spanish", "level": "Native" },
+    { "name": "English", "level": "B2, professional" }
   ],
+  "ui": {
+    "skip": "Skip to content",
+    "navExperience": "Experience",
+    "navWork": "Work",
+    "navContact": "Contact",
+    "viewCv": "View CV",
+    "getInTouch": "Get in touch",
+    "jumpToYear": "Jump to a year",
+    "workTitle": "What’s down there",
+    "problem": "The problem",
+    "decision": "The decision",
+    "result": "The result",
+    "toolsTitle": "What I dig with",
+    "backgroundTitle": "Where it started",
+    "education": "Education",
+    "certifications": "Certifications",
+    "languages": "Languages",
+    "contactLead": "Want to dig deeper?",
+    "cv": "CV",
+    "loadError": "The rest of this page could not load. You can still reach me by email or on LinkedIn.",
+    "cvPageTitle": "CV",
+    "cvPrint": "Print or save as PDF",
+    "cvBack": "Back to the site",
+    "cvSummary": "Professional summary",
+    "cvExperience": "Professional experience",
+    "cvSkills": "Technical skills",
+    "cvSoftSkills": "Professional skills",
+    "cvProjects": "Key projects",
+    "cvTech": "Technologies"
+  },
   "meta": {
-    "openGraph": {
-      "title": "Luis Henriquez | Senior Backend Developer",
-      "description": "Senior Computer Engineer with 11+ years of experience in high-transaction backend systems"
-    },
-    "footer": {
-      "ip": "192.168.1.104",
-      "encoding": "UTF-8",
-      "mode": "SUPERUSER"
-    }
+    "title": "Luis Henriquez, senior backend engineer",
+    "description": "Senior backend engineer in Bogotá. Python and Django systems underneath credit products in six countries."
   }
 }

@@ -1,0 +1,4 @@
+# Local drafts and tooling: GitHub Pages would publish anything committed
+.design/
+.claude/
+docs/
